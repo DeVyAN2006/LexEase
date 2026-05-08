@@ -1,6 +1,6 @@
-Built during a 24-hour university hackathon 🚀
+# LexEase AI ⚖️
 
-LexEase AI ⚖️
+> Built during a 24-hour university hackathon 🚀
 
 LexEase AI is an AI-powered legal research assistant designed to answer Indian legal queries by grounding responses in actual statutory provisions rather than generic AI outputs.
 
@@ -8,78 +8,84 @@ The system combines modern information retrieval techniques with large language 
 
 Built during a 24-hour pre-hackathon, LexEase demonstrates how AI can make complex legal information more accessible and easier to understand.
 
-Key Features
+---
 
-• Searches across 1300+ sections from major Indian statutes
-• Uses hybrid retrieval (semantic embeddings + BM25 search)
-• Applies cross-encoder reranking to prioritize the most relevant statutes
-• Generates structured legal explanations grounded in retrieved sections
-• Returns citations, legal analysis, confidence scores, and risk indicators
+## Key Features
 
-System Architecture
+- 🔍 Searches across **1300+ sections** from major Indian statutes
+- 🔗 Uses **hybrid retrieval** (semantic embeddings + BM25 search)
+- 🎯 Applies **cross-encoder reranking** to prioritize the most relevant statutes
+- 🧠 Generates **structured legal explanations** grounded in retrieved sections
+- 📋 Returns **citations, legal analysis, confidence scores, and risk indicators**
 
-LexEase uses a multi-stage Retrieval-Augmented Generation (RAG) pipeline:
+---
 
+## System Architecture
+
+LexEase uses a multi-stage **Retrieval-Augmented Generation (RAG)** pipeline:
 User Query
-     ->
+↓
 React Frontend
-     ->
+↓
 Node.js Backend API
-     ->
+↓
 Python Retrieval Engine
-     ->
-Hybrid Search
-(BM25 + Sentence Embeddings)
-     ->
+↓
+Hybrid Search (BM25 + Sentence Embeddings)
+↓
 Cross-Encoder Reranking
-     ->
+↓
 Top Legal Sections
-     ->
+↓
 LLM Reasoning (Gemini)
-     ->
+↓
 Structured Legal Response
 
+---
 
-Tech Stack:
+## Tech Stack
 
-Frontend
-• React
-• Vite
+| Layer              | Technology                                        |
+|--------------------|---------------------------------------------------|
+| **Frontend**       | React, Vite                                       |
+| **Backend**        | Node.js, Express                                  |
+| **Retrieval Engine** | FastAPI, Sentence Transformers, Cross-Encoder Reranker, BM25 (rank-bm25) |
+| **AI Model**       | Gemini API                                        |
 
-Backend
-• Node.js
-• Express
+---
 
-Retrieval Engine
-• FastAPI
-• Sentence Transformers
-• Cross-Encoder reranker
-• BM25 (rank-bm25)
+## Example Query
 
-AI Model
-• Gemini API
+**Question:** Can police arrest someone without a warrant in India?
 
-Example Query
+**Output includes:**
+- Overview of the legal rule
+- Detailed legal analysis
+- Relevant statutory citations
+- Confidence score
+- Risk classification
 
-Question
+---
 
-Can police arrest someone without a warrant in India?
-
-Output
-
-• Overview of legal rule
-• Detailed legal analysis
-• Relevant statutory citations
-• Confidence score
-• Risk classification
-
-Motivation
+## Motivation
 
 Understanding legal documents often requires navigating dense statutory texts and complex legal language. LexEase aims to simplify access to legal knowledge by combining AI reasoning with grounded statutory retrieval.
 
-Future Improvements
+---
 
-• Expand legal datasets across more Indian statutes
-• Improve statute-aware retrieval
-• Add case law support
-• Deploy as a public web application
+## Future Improvements
+
+- [ ] Expand legal datasets across more Indian statutes
+- [ ] Improve statute-aware retrieval
+- [ ] Add case law support
+- [ ] Deploy as a public web application
+
+---
+
+## Contributors
+
+| Name | GitHub |
+|------|--------|
+| Devyan Nitharwal | [@DeVyAN2006](https://github.com/DeVyAN2006) |
+| Yash Pareek | [@yashpareek10](https://github.com/yashpareek10) |
+| Tanishq Khandelwal | [@tanishaqkhandelwal69-lgtm](https://github.com/tanishaqkhandelwal69-lgtm) |
